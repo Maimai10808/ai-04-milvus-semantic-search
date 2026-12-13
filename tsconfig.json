@@ -1,0 +1,30 @@
+{
+  // NodeNext 让 TypeScript 使用 Node.js 原生 ESM 的解析规则。
+  // 本地模块必须写成运行时真实会去加载的路径，也就是 .js 后缀；
+  // 源文件仍然是 .ts。tsx 直接运行和 tsc 编译后再用 node 运行，都走同一套规则。
+  "compilerOptions": {
+    "target": "ESNext",
+    "lib": ["ESNext"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+
+    "rootDir": "src",
+    "outDir": "dist",
+    "types": ["node"],
+
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+    "noEmitOnError": true,
+    "skipLibCheck": true
+  },
+  "include": ["src"]
+}

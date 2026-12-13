@@ -1,0 +1,32 @@
+{
+  "name": "milvus-ts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "tsc",
+    "init": "tsx src/examples/init.ts",
+    "insert": "tsx src/examples/insert.ts",
+    "query": "tsx src/examples/query.ts",
+    "scalar": "tsx src/examples/scalar.ts",
+    "update": "tsx src/examples/update.ts",
+    "delete": "tsx src/examples/delete.ts",
+    "rag": "tsx src/examples/rag.ts"
+  },
+  "dependencies": {
+    "@langchain/core": "1.5.2",
+    "@langchain/openai": "1.8.6",
+    "@zilliz/milvus2-sdk-node": "3.0.11",
+    "dotenv": "18.0.10",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2"
+  }
+}
