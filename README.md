@@ -1,5 +1,7 @@
 # Milvus 日记向量检索
 
+[Engineering Lab](https://github.com/Maimai10808/engineering-lab) · AI-04 · `ai-04-milvus-semantic-search`
+
 [学习指南](docs/MILVUS_LEARNING_GUIDE.md) · [实验记录](docs/PROJECT_VALIDATION_REPORT.md) · [数据访问层](src/modules/diary/diary.repository.ts)
 
 ```sh
